@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coming Soon</title>
+    <style>
+      :root {
+        --beige: #f8e9dd;
+        --pink: #f77ca3;
+        --bold1: #db3a34;
+        --bold2: #4c375a;
+        --black: #242022;
+        --white: #fff;
+      }
+
+      body {
+        margin: 0;
+        padding: 0;
+        min-height: 100vh;
+        background: var(--beige);
+        font-family: "Poppins", Arial, sans-serif;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .container {
+        background: var(--white);
+        border-radius: 24px;
+        box-shadow: 0 8px 32px rgba(220, 53, 69, 0.12),
+          0 2px 4px rgba(76, 55, 90, 0.1);
+        max-width: 380px;
+        padding: 40px 24px 28px;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+      }
+
+        .logo-wrap img{
+          width: 180px;
+          height: 180px;
+        }
+
+      
+      /* Floating pink hearts */
+      .float-shape {
+        position: absolute;
+        z-index: 0;
+        animation: float 5s infinite alternate;
+      }
+
+      .float-heart {
+        left: 260px;
+        top: 62px;
+        font-size: 18px;
+        color: var(--pink);
+        animation-delay: 0.8s;
+      }
+        .float-heart2 {
+        left: 235px;
+        top: 72px;
+        font-size: 18px;
+        color: var(--pink);
+        animation-delay: 0.4s;
+      }
+        .float-heart3 {
+        left: 220px;
+        top: 52px;
+        font-size: 18px;
+        color: var(--pink);
+        animation-delay: 0s;
+      }
+
+      @keyframes bounce {
+        to {
+          transform: translateY(16px);
+        }
+      }
+
+      @keyframes float {
+        from {
+          transform: translateY(0);
+        }
+
+        to {
+          transform: translateY(-22px);
+        }
+      }
+
+      h1 {
+        color: var(--bold2);
+        font-size: 2.1rem;
+        font-weight: 700;
+        margin-bottom: 13px;
+      }
+
+      p {
+        color: var(--bold1);
+        font-size: 1.1rem;
+        margin-bottom: 26px;
+        font-weight: 500;
+      }
+
+      .email-input {
+        margin: 16px 0 18px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .email-input input[type="email"] {
+        padding: 10px;
+        border: none;
+        border-radius: 5px 0 0 5px;
+        min-width: 120px;
+        background: var(--beige);
+        color: var(--bold2);
+        outline: none;
+        font-size: 1rem;
+        font-family: inherit;
+        transition: box-shadow 0.2s;
+      }
+
+      .email-input input[type="email"]:focus {
+        box-shadow: 0 0 2px var(--bold2);
+      }
+
+      .email-input button {
+        padding: 10px 15px;
+        border: none;
+        background: var(--pink);
+        color: var(--white);
+        font-weight: bold;
+        border-radius: 0 5px 5px 0;
+        cursor: pointer;
+        transition: background 0.3s;
+        font-size: 1rem;
+      }
+
+      .email-input button:hover {
+        background: var(--bold1);
+      }
+
+      /* Social icons row */
+      .social-row {
+        margin: 18px auto 0;
+        display: flex;
+        justify-content: center;
+        gap: 19px;
+      }
+
+      .social-row a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 34px;
+        height: 34px;
+        border-radius: 50%;
+        background: var(--pink);
+        text-decoration: none;
+        transition: background 0.2s;
+        box-shadow: 0 2px 8px 0 #f77ca349;
+      }
+
+      .social-row a:hover {
+        background: var(--bold1);
+      }
+
+      .social-row svg {
+        width: 20px;
+        height: 20px;
+        fill: var(--white);
+        vertical-align: middle;
+      }
+
+      footer {
+        margin-top: 22px;
+        color: var(--bold2);
+        opacity: 0.8;
+        font-size: 0.96rem;
+        font-weight: 400;
+      }
+
+      @media (max-width: 470px) {
+        .container {
+          padding: 23px 7vw 14px;
+        }
+
+        h1 {
+          font-size: 1.4rem;
+        }
+
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="logo-wrap">
+        <div>
+            <img src="np2.png"
+                            alt="Neha Parab - Professional Personal Stylist" loading="lazy">
+
+            <span class="float-shape float-heart">&#10084;</span>
+            <span class="float-shape float-heart2">&#10084;</span>
+            <span class="float-shape float-heart3">&#10084;</span>
+        </div>
+      </div>
+
+      <h1 style="color: #f77ca3;">Coming Soon</h1>
+      <p>
+        We’re launching our new site soon. Stay stylish—subscribe for updates!
+      </p>
+
+      <!-- <div class="email-input"> -->
+        <!-- <input type="email" placeholder="Your email" />
+        <a href="mailto:style.whimsie@gmail.com">Notify Me</a> -->
+        <!-- <button mailto:>Notify Me</button> -->
+      <!-- </div> -->
+         <form class="email-input" name="notify" method="POST" data-netlify="true">
+            <input type="email" name="email" placeholder="Your email" required />
+            <button type="submit">Notify Me</button>
+        </form>
+      
+
+      <div class="social-row">
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/style.whimsy" title="Instagram">
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M12 2.2c3.2 0 3.584.012 4.85.07 1.17.057 1.963.24 2.418.412a4.633 4.633 0 0 1 1.68 1.08 4.633 4.633 0 0 1 1.08 1.68c.172.455.355 1.248.412 2.418.058 1.266.07 1.65.07 4.85s-.012 3.584-.07 4.85c-.057 1.17-.24 1.963-.412 2.418a4.633 4.633 0 0 1-1.08 1.68 4.633 4.633 0 0 1-1.68 1.08c-.455.172-1.248.355-2.418.412-1.266.058-1.65.07-4.85.07s-3.584-.012-4.85-.07c-1.17-.057-1.963-.24-2.418-.412a4.633 4.633 0 0 1-1.68-1.08 4.633 4.633 0 0 1-1.08-1.68c-.172-.455-.355-1.248-.412-2.418C2.212 15.584 2.2 15.2 2.2 12s.012-3.584.07-4.85c.057-1.17.24-1.963.412-2.418A4.633 4.633 0 0 1 3.76 3.05a4.633 4.633 0 0 1 1.68-1.08c.455-.172 1.248-.355 2.418-.412C8.416 2.212 8.8 2.2 12 2.2zm0-2.2C8.736 0 8.332.012 7.052.07 5.7.128 4.663.318 3.7.7c-.955.382-1.75.892-2.544 1.686C.52 3.179.01 4.013-.372 4.969c-.382.963-.572 1.999-.63 3.352C-.012 8.334 0 8.736 0 12c0 3.264.012 3.668.07 4.948.058 1.353.248 2.39.63 3.352.382.955.892 1.75 1.686 2.544.795.794 1.589 1.304 2.544 1.686.963.382 1.999.572 3.352.63C8.332 23.988 8.736 24 12 24s3.668-.012 4.948-.07c1.353-.058 2.39-.248 3.352-.63.955-.382 1.75-.892 2.544-1.686.794-.794 1.304-1.589 1.686-2.544.382-.963.572-1.999.63-3.352.058-1.28.07-1.684.07-4.948 0-3.264-.012-3.668-.07-4.948-.058-1.353-.248-2.39-.63-3.352A7.527 7.527 0 0 0 21.3.7c-.955-.382-1.999-.572-3.352-.63C15.668.012 15.264 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zm0 10.162a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm7.842-10.406a1.44 1.44 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0z"></path>
+          </svg>
+        </a>
+        <!-- Facebook -->
+        <a href="#" title="Facebook">
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M22.677 0H1.327C.595 0 0 .587 0 1.31V22.69C0 23.413.595 24 1.327 24H12.82V14.87h-3.33v-3.64h3.33V8.413c0-3.289 2.007-5.077 4.933-5.077 1.402 0 2.606.104 2.957.15v3.43h-2.03c-1.59 0-1.897.755-1.897 1.865V11.23h3.793l-.495 3.64h-3.298V24h6.455C23.405 24 24 23.413 24 22.69V1.31C24 .587 23.405 0 22.677 0"></path>
+          </svg>
+        </a>
+        <!-- Twitter (X) -->
+        <a href="#" title="Twitter">
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M17.316 4.746c-1.02.455-2.12.763-3.287.908 1.18-.703 2.09-1.817 2.515-3.12-1.106.656-2.334 1.13-3.64 1.384C11.28 2.457 9.97 2 8.566 2c-2.725 0-4.933 2.253-4.933 5.037 0 .397.045.784.128 1.155C2.52 7.945 1.34 7.11.534 5.94c-.433.76-.68 1.645-.68 2.59 0 1.785.867 3.363 2.184 4.29-.808-.025-1.57-.264-2.238-.656v.07c0 2.495 1.687 4.574 3.93 5.05-.409.116-.84.183-1.285.183-.316 0-.618-.03-.918-.087.619 1.975 2.415 3.414 4.545 3.454-1.665 1.333-3.764 2.13-6.048 2.13-.393 0-.779-.022-1.163-.066 2.157 1.389 4.711 2.194 7.457 2.194 8.947 0 13.846-7.471 13.846-13.945 0-.211-.005-.422-.015-.632.961-.7 1.797-1.58 2.458-2.58z"></path>
+          </svg>
+        </a>
+        <!-- YouTube -->
+        <a href="https://www.youtube.com/@style.whimsy" title="YouTube" aria-label="YouTube">
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M21.8 8s-.2-1.4-.8-2c-.8-.8-1.6-.8-2-1-2.8-.2-7-.2-7-.2s-4.2 0-7 .2c-.4 0-1.2.2-2 1-.6.6-.8 2-.8 2S1 9.7 1 11.3v1.4C1 14.3 1.2 16 1.2 16s.2 1.4.8 2c.8.8 1.6.8 2 1 2.8.2 7 .2 7 .2s4.2 0 7-.2c.4 0 1.2-.2 2-1 .6-.6.8-2 .8-2s.2-1.7.2-3.3v-1.4C22 9.7 21.8 8 21.8 8zm-11 7V9.1L15.5 12 10.8 15z"></path>
+          </svg>
+        </a>
+      </div>
+      <footer>&copy; 2025 StyleWhimsy. All Rights Reserved.</footer>
+    </div>
+  </body>
+</html>
